@@ -1,0 +1,36 @@
+body {
+    text-align: center;
+    margin-top: 35vh;
+    font-size: 1.5em;
+    background-image: url('https://wallpapercave.com/wp/wp13153820.jpg');
+    background-size: cover;
+    color: white;
+}
+
+.count{
+    font-size: 1.2em;
+}
+
+.input{
+    border-radius: 8px;
+    font-size: .7em;
+    background-color: rgb(204, 202, 202);
+}
+
+#myBtn{
+    font-size: .9em;
+    padding: 10px 80px;
+    border-radius: 10px;
+    background-color: rgb(204, 202, 202);
+    cursor: pointer;
+    transition: background-color .25s;
+}
+
+#myBtn:hover{
+    background-color: rgb(155, 155, 155);
+}
+
+#myLabel{
+    font-size: 2em;
+}
+
